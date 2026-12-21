@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rahullpc.github.io/ruangscore/sitemap.xml
+Sitemap: https://ruangscore.xyz/sitemap.xml
